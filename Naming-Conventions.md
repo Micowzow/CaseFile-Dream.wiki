@@ -1,13 +1,13 @@
 Naming Conventions
 
-# Conventions for Scene Elements #
+### Conventions for Scene Elements ###
 
-# Conventions For File Structure #
+### Conventions For File Structure ###
 
-# Conventions For Art Assets #
+### Conventions For Art Assets ###
 
-# Conventions For Scripts#
+### Conventions For Scripts ###
 
-# Conventions for Class names #
+### Conventions for Class names ###
 
-# Conventions for Method names #
+### Conventions for Method names ###
