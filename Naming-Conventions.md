@@ -8,6 +8,8 @@ Naming Conventions
 
 ### Conventions For Scripts ###
 
+## Conventions for Scripting ##
+
 ### Conventions for Class names ###
 
 ### Conventions for Method names ###
