@@ -7,6 +7,7 @@ Naming Conventions
 ### Conventions For Art Assets ###
 
 ### Conventions For Scripts ###
+> using Pascale for Script assets Eg. ScriptAsset
 
 ## Conventions for Scripting ##
 
