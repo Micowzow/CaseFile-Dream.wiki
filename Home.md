@@ -1,0 +1,5 @@
+#Home page for Case File: Dream#
+
+Welcome to the Wiki hub for Case File: Dream
+
+##Links to Wiki pages
