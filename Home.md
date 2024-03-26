@@ -3,3 +3,9 @@
 Welcome to the Wiki hub for Case File: Dream
 
 ## Links to Wiki pages ##
+
+[[Core Mechanics]]
+
+[[Mechanics]]
+
+[[Naming Conventions]]
