@@ -1,1 +1,3 @@
-tbc.
+Main Character
+
+NPCs
