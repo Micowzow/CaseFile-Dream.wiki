@@ -8,7 +8,7 @@ Naming Conventions
 > using camelCase for Art Assets Eg. tilesetBricks
 > - Tileset => tileset[Name]
 > - Prop => prop[Name+Size]
-> -Sprite Sheet => sheet[Name+Width-Height] eg sheetMainChara64-64
+> - Sprite Sheet => sheet[Name+Width-Height] eg sheetMainChara64-64
 
 ### Conventions For Scripts ###
 > using Pascale for Script assets Eg. ScriptAsset
