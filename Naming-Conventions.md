@@ -1,4 +1,4 @@
-# Naming Conventions # 
+## Naming Conventions ## 
 
 For FOLDERS use PascalCase eg. GeneralFolder
 
@@ -9,7 +9,7 @@ For SCRIPTS use PascalCase eg. ScriptAsset
 
 For UNITY SCENE ELEMENTS use PascalCase eg. SceneObject
 
-# Naming Conventions For Script Elements # 
+## Naming Conventions For Script Elements ## 
 
 Class Names in PascalCase eg. GeneralClass
 
