@@ -1,24 +1,20 @@
-Naming Conventions
+# Naming Conventions # 
 
-### Conventions for Scene Elements ###
+For FOLDERS use PascalCase eg. GeneralFolder
 
-### Conventions For File Structure ###
+For ART ASSETS use PacalCase eg. ArtAsset
 
-### Conventions For Art Assets ###
-> using camelCase for Art Assets Eg. tilesetBricks
-> - Tileset => tileset[Name]
-> - Prop => prop[Name]
-> - Sprite Sheet => sheet[Name+AnimationName+Width-Height] eg sheetMainCharaIdle64-64
 
-### Conventions For Scripts ###
-> using Pascale for Script assets Eg. ScriptAsset
+For SCRIPTS use PascalCase eg. ScriptAsset
 
-## Conventions for Scripting ##
+For UNITY SCENE ELEMENTS use PascalCase eg. SceneObject
 
-### Conventions for Class names ###
+# Naming Conventions For Script Elements # 
 
-> Using Pascal for Class naming eg. ClassName
+Class Names in PascalCase eg. GeneralClass
 
-### Conventions for Method names ###
+Method Names in PascalCase eg. GeneralMethod
 
-> using Pascal for Method names eg. MethodName
+Non Member Variable Names are camelCase eg. nonMemberVariable
+
+Member Variables are camelCase eg. memberVariable
