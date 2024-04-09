@@ -20,3 +20,5 @@ The player can use the 'E' key to interact with various types of objects
 * Examine Interactions: Examinable items or Environment elements create a pop up window with an image and a description window when the player interacts with them. eg. Objects such as Signs or objects of interest.
 * Pick Up Interactions:
 * Grab Interactions: Grab Interactions are items that can be held by the player in their hand to help complete puzzles or interact with other world elements. eg. Lanterns to light up dark areas
+
+### NPC Interaction ###
