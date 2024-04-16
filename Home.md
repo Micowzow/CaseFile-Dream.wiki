@@ -8,18 +8,22 @@ Welcome to the Wiki hub for Case File: Dream
 
 [[Backstory]]
 
+[[Concept Art]]
+
 [[Core Mechanics]]
 
 [[Mechanics]]
 
 [[Flow Chart]]
 
-[[Naming Conventions]]
+[[Game Design]]
+
+[[In Game Assets]]
 
 [[Level Design]]
 
-[[Concept Art]]
+[[Mechanics]]
 
-[[In Game Assets]]
+[[Naming Conventions]]
 
 [[Unity Checklist]]
