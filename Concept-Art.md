@@ -37,8 +37,6 @@
 (Catherine)
 
 
-## Tutorial/Intro ##
-
 # Main Menu #
 ![Main Menu Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/638b9da3-a6fa-4e11-b0c0-54db0374cb4a)
 (Catherine)
