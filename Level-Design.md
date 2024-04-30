@@ -1,6 +1,6 @@
 # World Map #
 * Church Area
-* Other Area to be updated Semester 2
+* Other Areas to be updated Semester 2
 
 # Church Area #
 ## Level.Intro ##
