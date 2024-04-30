@@ -40,3 +40,8 @@
 * Functional Menus and UIs
 
 ## Second Semester
+* New Areas with actual murder case solving
+* Finalize Arts in Game
+* Finalize Levels in Game
+* Finalize Story in Game
+* Finalize UIs in Game
