@@ -9,6 +9,10 @@
 * Mystery
 
 # Target Audience
+* Age 15+
+* Who enjoys narrative and story
+* Who enjoys suspense and mystery
+* Who enjoys puzzle solving challenges
 
 # Game Flow
 * Talk to NPCs to learn the goals for the area (levels)
