@@ -15,6 +15,7 @@
 * Starts explore the map to find items and clues for murder cases
 * Bring all the required items and clues back to NPCs to get their memories (memories are the major clues for the final case - Reveal the Murderer)
 * Punish the Murderer, Game ends
+
 (Details in Flow Chart section)
 
 # Look and Feel
