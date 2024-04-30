@@ -5,9 +5,9 @@
 # Feature Set
 
 # Genre
-* 2D Fantasy Adventure Platformer
+* 2D Adventure Platformer
 * Detective / Mystery
-* Story, Exploration and Puzzle
+* Fantasy Story, Exploration and Puzzle
 
 # Target Audience
 * Age 15+
