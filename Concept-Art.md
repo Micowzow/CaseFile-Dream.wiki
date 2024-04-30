@@ -31,6 +31,9 @@
 ![Background Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/d74b21cb-be09-4f1e-98f3-d99eef96136d)
 (Catherine)
 
+![Church Area Map Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/b89cd47d-d7c8-4235-8af5-b2805d05ca52)
+(Xinran)
+
 ![Environment Concept 1](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/aed82a27-3c49-4741-86bb-9371bb594550)
 (Catherine)
 
