@@ -3,6 +3,7 @@
   * Level Intro (Underground Hallway)
   * Outside Church
   * Inside Church
+  * Underground Dungeons / Starts investigate murder cases (Semester 2)
 * Other Areas to be updated Semester 2
 
 # Church Area #
