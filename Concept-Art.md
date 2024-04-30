@@ -22,6 +22,7 @@
 (Xinran)
 
 ## Evil God ##
+(to be added Semester 2)
 # Envioronment Concept Art # 
 
 ![First Map Ideas](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/bfa29d31-151e-4253-99a5-16bc18370474)
