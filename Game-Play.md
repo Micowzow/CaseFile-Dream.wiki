@@ -5,7 +5,7 @@ After opening the game up players are met with the main menu. Most of the screen
 
 The first level is a basic tutorial for the game. A timer will appear in the corner to push a sense of urgency onto the player. Other UI elements aside from WASD which appears next to the character immediately included when the player opens the game is the control guides which appear next to items the player must interact with. We do not currently have a controls section in the game so having the text on screen to direct the player is critical in order to describe how to play. The objective is not revealed until the player makes it to the next room and interacts with the Deer. 
 
-The main game play introduces immediately the importance of light to the game. The main menu is dark with a bright shining light. When players enter the game, they are encouraged to interact with different forms of light in order to solve puzzles. 
+The main game play introduces immediately the importance of _light_ to the game. The main menu is dark with a bright shining light. When players enter the game, they are encouraged to interact with different forms of light in order to solve puzzles. 
 
 There is currently no music for the game.
 - death times
