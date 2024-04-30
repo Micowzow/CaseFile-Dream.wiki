@@ -1,6 +1,7 @@
 ## Description ##
 
 ## First Five Minutes ##
+After opening the game up players are met with the main menu. Most of the screen is pitch black aside from a open window which lets bright light shine in. Here the silhouette of the main character is outlined as they stand in front of the door, inviting the player to play and explore the world a head of them. The game has two buttons: Play and Exit.
 
 ## Controls and Mechanics ##
 Pick up candle: E
