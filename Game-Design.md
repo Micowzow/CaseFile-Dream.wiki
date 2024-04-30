@@ -30,10 +30,13 @@
 
 ## First Semester
 * Finish the Intro/Tutorial level of the game that showcases:
-  * Some major game mechanics
+  * Some major game mechanics:
+    * (a list here)
   * Character controls
-  * Environment interactions
-  * World concepts / Theme
+  * Environment - Parallax Scrolling Effects
+  * Environment - Lighting & Particle Effects
+  * World concepts: Characters / Environments
+  * Character / Enemy / Environment asset Animations
 * Functional Menus and UIs
 
 ## Second Semester
