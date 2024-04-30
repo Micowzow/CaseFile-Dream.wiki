@@ -11,6 +11,7 @@
 # Target Audience
 
 # Game Flow
+(Details In Flowchart section)
 
 # Look and Feel
 
