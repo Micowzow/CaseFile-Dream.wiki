@@ -29,5 +29,11 @@
 # Project Scope
 
 ## First Semester
+* Finish the Intro/Tutorial level of the game that showcases:
+  * Some major game mechanics
+  * Character controls
+  * Environment interactions
+  * World concepts / Theme
+* Functional Menus and UIs
 
 ## Second Semester
