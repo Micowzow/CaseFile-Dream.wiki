@@ -23,7 +23,8 @@
 
 (Details in Flow Chart section)
 
-# Look and Feel
+# Player Experience
+## Look and Feel
 
 # Project Scope
 
