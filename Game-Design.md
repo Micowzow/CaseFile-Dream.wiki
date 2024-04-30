@@ -5,6 +5,8 @@
 # Feature Set
 
 # Genre
+* 2D Action-Adventure Platformers
+* Mystery
 
 # Target Audience
 
