@@ -13,7 +13,7 @@
 # Game Flow
 * Talk to NPCs to learn the goals for the area (levels)
 * Starts explore the map to find items and clues for murder cases
-* Bring all the required items and clues back to NPCs to get their memories (Major clues for the final case - Reveal the Murderer)
+* Bring all the required items and clues back to NPCs to get their memories (memories are the major clues for the final case - Reveal the Murderer)
 * Punish the Murderer, Game ends
 (Details in Flow Chart section)
 
