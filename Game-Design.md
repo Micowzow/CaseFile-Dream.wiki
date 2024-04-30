@@ -2,6 +2,7 @@
 
 # Title Screen
 Design Insights (why choosing this design?) - Semester 2
+
 (Insert Final Image of Title Screen here - Semester 2)
 # Feature Set
 
