@@ -1,7 +1,8 @@
 # Game Concept
 
 # Title Screen
-
+Design Insights (why choosing this design?) - Semester 2
+(Insert Final Image of Title Screen here - Semester 2)
 # Feature Set
 
 # Genre
@@ -25,6 +26,10 @@
 
 # Player Experience
 ## Look and Feel
+* 2D mixed art styles (pixel art & hand-painted)
+* Dream like world / Dark Fantasy / Religious Fantasy / Surreal Animals
+* Being chased by time, nightmares, destiny
+* Environment changes as the game progresses, in contrast: at start - Dark Nightmare World vs. in the end - Bright Lively World
 
 # Project Scope
 
