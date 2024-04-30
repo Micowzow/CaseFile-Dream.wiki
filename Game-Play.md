@@ -1,6 +1,6 @@
-# Description
+## Description ##
 
-# First Five Minutes
+## First Five Minutes ##
 
 ## Controls and Mechanics ##
 Pick up candle: E
