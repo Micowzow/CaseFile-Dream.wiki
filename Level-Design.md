@@ -9,10 +9,26 @@
 ## Level Intro ##
 **Aim:** This level act as a tutorial for players to learn the basic game mechanics and controls of the game and introduce players to the world concepts.
 
-**Concept:** The place that player first lands after transporting to the Dream World, the underground hallway before entering the Church (major area).
+**Concept:** The place that player first lands after transporting to the Dream World, the underground hallway before entering the Church (major area); Keywords: Underground, Abandoned.
 
 **Map Blockout**
 (Blockout image without art asset)
+
+**Map Design**
+(level image with art asset added)
+
+## Outside Church ##
+**Aim:** Showing the environment above ground and the outside look of the Church.
+
+**Concept:** Currently the Church is under evil influence from the nightmares in the Dream World; Keywords: Nightmare, Church, Candles.
+
+**Map Design**
+(level image with art asset added)
+
+## Inside Church ##
+**Aim:** Showing the inside look of the Church.
+
+**Concept:** Currently the Church is under evil influence from the nightmares in the Dream World; Keywords: Nightmare, Church, Candles.
 
 **Map Design**
 (level image with art asset added)
