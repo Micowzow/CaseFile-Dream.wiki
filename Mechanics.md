@@ -22,3 +22,6 @@ The player can use the 'E' key to interact with various types of objects
 * Grab Interactions: Grab Interactions are items that can be held by the player in their hand to help complete puzzles or interact with other world elements. eg. Lanterns to light up dark areas
 
 ### NPC Interaction ###
+* When the player walks into the trigger for an NPC they will begin to speak to the player with pop up dialogue boxes.
+* Players can hit the F key or Left click the continue dialogue button to advance dialogue
+* NPCs will give the player information about an area or help with certain puzzle elements
