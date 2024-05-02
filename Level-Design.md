@@ -36,9 +36,11 @@
 
 # Layering in Unity #
 **Parallax Scrolling (layers from bottom 0 to top):** 
-* Background
-* Midground 1
-* Midground 2
-* Tile map (Same layer as Character is)
-* Front 1
-* Front 2
+* Background 3
+* Background 2
+* Background 1 
+* Midground 
+* Platforms
+* Tile map (Default Same layer as Character is)
+* Foreground 1
+* Foreground 2
