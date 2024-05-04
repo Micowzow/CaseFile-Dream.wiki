@@ -1,10 +1,10 @@
 # Character Concept Art # 
 
-## Main Character ##
+### Main Character ###
 ![MainCharacterConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/173175c8-3ae1-4ce3-b459-9706c343153c)
 (Xinran)
 
-## NPCs ##
+### NPCs ###
 ![NPCConceptSilhouette](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/1ca300af-285e-4898-a9f2-51fc995e620e)
 (Catherine)
 
@@ -13,15 +13,15 @@
 ![PriestColorTest](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/7ed1eecd-cee6-40ca-b3a7-31421c6601c0)
 (Xinran)
 
-## Victims ##
+### Victims ###
 ![VictimConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/f29a18d7-d1d2-4390-9363-453b9c021499)
 (Catherine)
 
-## Creatures (Nightmares) ##
+### Creatures (Nightmares) ###
 ![CreatureConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/b4fbc8f5-7337-43ee-ba24-118aad6165e5)
 (Xinran)
 
-## Evil God ##
+### Evil God ###
 (to be added Semester 2)
 # Envioronment Concept Art # 
 
@@ -41,6 +41,6 @@
 (Catherine)
 
 
-# Main Menu #
+### Main Menu ###
 ![Main Menu Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/638b9da3-a6fa-4e11-b0c0-54db0374cb4a)
 (Catherine)
