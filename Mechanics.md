@@ -1,5 +1,3 @@
-Mechanics
-
 ### Movement ### 
 
 The movement is controlled by a custom script utilizing movement modelled off of 2D games such as Celeste and Hollow Knight. The controller uses a 2D rigidbody and Vector 2 movement inputs on a 2D TileMap.
