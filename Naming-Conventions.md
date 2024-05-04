@@ -28,6 +28,6 @@ for PROP items use camelCase with prefix _**prop**_ in format propNameVariantWid
 
 for SPRITESHEETS use camelCase with prefix _**sheet**_ in format sheetCharacterNameAnimationCellwidth-Cellheight (eg sheetMainCharaIdle64-64)
 
-for environment assets use camelCase with prefix _**mid**_ for midground and _**back**_ for background in format midItemVariant (eg midLogDefault)
+for Environment assets use camelCase with prefix _**mid**_ for midground and _**back**_ for background in format midItemVariant (eg midLogDefault)
 
 
