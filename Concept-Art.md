@@ -23,6 +23,7 @@
 
 ### Evil God ###
 (to be added Semester 2)
+
 # Envioronment Concept Art # 
 
 ![First Map Ideas](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/bfa29d31-151e-4253-99a5-16bc18370474)
@@ -41,6 +42,8 @@
 (Catherine)
 
 ![Scene 2 Concept Continued](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/8655c398-84cc-42cb-844d-5770b2abbde0)
+(Catherine)
+![Game Assets Catherine](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/c499dd17-599d-4982-b50b-fe00cfedec02)
 (Catherine)
 
 
