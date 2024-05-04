@@ -7,7 +7,9 @@
 
 ### Proportions
 - the main character is small for the world around them, items that could be comfortably carried by other characters are about as big as the main character 
-- rule of thumb, regular sized carriable props such as candles or books should be one block (32*32) in size
-![egular size character, Main character, candles](https://media.discordapp.net/attachments/560078810826145793/1225360785450995773/image.png?ex=6620d929&is=660e6429&hm=b7c3d965cce16fbe6a515a5af526e715dc21264f7166c3b92e0eb849b70b9612&=&format=webp&quality=lossless)
+- rule of thumb, regular sized carryable props such as candles or books should be around one block (32*32) in size
+![regular sized character, main character, items that can be carried by main character](https://github.com/Micowzow/CaseFile-Dream/assets/163104465/b44ee9fc-0225-499b-ad82-bf2f7bc33924)
 
 ### 
+
+
