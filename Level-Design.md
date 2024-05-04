@@ -17,6 +17,7 @@
 
 **Map Design**
 (level image with art asset added)
+![image](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/8a3cb858-9cf8-4911-8597-341f2db1039c)
 
 ## Outside Church ##
 **Aim:** Showing the environment above ground and the outside look of the Church.
