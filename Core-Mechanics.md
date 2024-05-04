@@ -1,7 +1,6 @@
-Core Mechanics
 
-* Player movement: 2D x & y axis
-* Object grab: Lanterns (E Key)
+* Player movement: 2D x & y axis (WASD, and Space to jump).
+* Object grab: Lanterns (E Key), Flame (Q Key), Click (Left Mouse Button). 
 * Object Examine: World Elements
 * Object pick up: Item Enhancements (E Key)
 * Puzzle Elements around the world for the player to figure out and complete in order to unlock new level areas
