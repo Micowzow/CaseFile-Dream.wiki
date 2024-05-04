@@ -40,7 +40,15 @@
 ![First Colour Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/6b8719e6-0aa0-4481-a25d-2e944da19e1e)
 (Catherine)
 
+![Scene 2 Concept Continued](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/8655c398-84cc-42cb-844d-5770b2abbde0)
+(Catherine)
+
+
 
 ### Main Menu ###
 ![Main Menu Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/638b9da3-a6fa-4e11-b0c0-54db0374cb4a)
 (Catherine)
+
+![Menu Scene Background](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/e738222c-8ed0-45df-8b50-fb449a827d31)
+(Catherine)
+
