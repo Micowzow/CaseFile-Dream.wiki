@@ -1,9 +1,9 @@
-* Backstory
+### Backstory ### 
 In this medieval village, creatures from every nook of the Forest come to study magic. Being a mage is beneficial and spiritual for these folks, helping them learn to heal, support, and defend themselves and others. However, many of these mages are disappearing, some even being murdered. The head Priest and Professor plan to use light based memory magic to create a dream world. Here, they trust their star student, the main character, to focus their energy on the victims within the simulated dream. With their magic, the souls of these victims are briefly contactable. If the main character can locate them, they can learn more about these disappearances and stop this mage-hunt. A hunt that, if not stopped, the main character could later be killed as the last mage sacrifice and, with that power, release an ancient God who will destroy the land. Unless that is, the flame's power corrupts them, turns them to the dark side, and involves them in the murders.
 
 In the tutorial level, we learn that the source of safety for these mages comes from light. It is an ancient magic that dispels nightmares and reveals memories in the land of dreaming. Light is hard to create and is critical for keeping memories safe. While under the supervision of the head Priest, players need to locate the candles in the dream world, a fake simulation of our world, and return them to the Chandelier at the Cathedral. Once returned, a praying animation will occur, and the Chandelier will be levelled up, giving you buffs and providing information about the victims and how they died.
 
-* Opening Scene
+### Opening Scene ###  
 II A slow zoom-out stinger opens the game up in the beginner tutorial, a dark room leading up to the safe place, the Cathedral. This corridor leads the player upward, teaching them to walk, jump, and burn through walls with candles. Once unlocking the door, players walk towards a giant cathedral much bigger than the player. The door is made of stained glass and lights up the darkness. When entering the Cathedral a dip-to-black stinger is played. Now, players open up to a tall, overbearing cathedral room, which centres around a giant chandelier surrounded by windows that span from top to bottom, letting the light in. Here, the first NPC, the Professor, stands before the cauldron. 
 
 "Welcome to the land of dreams."
