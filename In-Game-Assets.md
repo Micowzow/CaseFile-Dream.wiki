@@ -37,3 +37,8 @@ see [Importing Into Unity](https://github.com/Micowzow/CaseFile-Dream/wiki/Anima
 
 ## Particle Systems
 
+particle systems are placed in the Particles folder inside the Prefabs folder
+
+any particle system is to be turned into a prefab
+
+[This Tutorial](https://youtu.be/Oo6ktMZzzhg?si=qQNPJsjGPt3LmpOq) goes through all settings relevant to particle effects made
