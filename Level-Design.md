@@ -12,14 +12,15 @@
 
 **Concept:** The place that player first lands after transporting to the Dream World, the underground hallway before entering the Church (major area); Keywords: Underground, Abandoned.
 
-**Map Design**
-
-Part 1
+**Map Design Part 1.**
+***
 
 ![levelUndergroundpart_1](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/be8597c1-5962-4dd0-997e-b50546bb4817)
 
-- Shallow hallway with the major items the Character needs to explore the world -
+**Shallow hallway with the major items the Character needs to explore the world**
+
 Purpose / Player learn to: 
+
 * control the character move and jump
 * pick up items
 * interact with fireflies while holding the candles (to light up a fire according to their colors)
@@ -28,11 +29,13 @@ Purpose / Player learn to:
 * use fire to activate an elevator
 * use elevator controller to call back elevator (optional)
 
-Part 2
+**Map Design Part 2.**
+***
 
 ![levelUndergroundpart_2](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/c5146685-cb99-4d70-a8d3-a866c20bba3d)
 
-Part 3
+**Map Design Part 3.**
+***
 
 ![levelUndergroundpart_3](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/6bd5ef70-258b-4987-9c21-f57da13476b7)
 
