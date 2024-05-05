@@ -16,7 +16,7 @@ Welcome to the Wiki hub for Case File: Dream
 
 [[Game Design]]
 
-[[Mechanics]]
+[[Game Play]]
 
 
 
