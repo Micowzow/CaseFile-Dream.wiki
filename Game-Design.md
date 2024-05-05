@@ -1,4 +1,5 @@
 # Game Concept
+
 [ short description of how the game works]
 
 # Title Screen
@@ -8,13 +9,9 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 (Insert Final Image of Title Screen here - Semester 2)
 
 # Feature Set
-* Command and customize your own pirate ship
-* Seize other ships and grow your pirate armada
-* Explore the distant seas and stake claims over your territory
-* Raid, plunder and attack seaport towns and islands
-* Wield dozens of weapons including daggers, swords, and scimitars
-* Sell your loot to grow your pirate empire
-* Recruit others to join your crew
+* Gather and use various forms of light to solve puzzles.
+* Discover new memories to unlock new worlds and levels.
+* Explore distance villages and various biomes to discover the full murder mystery.
 
 
 # Genre
