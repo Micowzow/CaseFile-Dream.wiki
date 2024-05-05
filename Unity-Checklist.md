@@ -61,3 +61,19 @@ Unity Checklist
 * Carpet Tile Set
 * Rule Set Tile Set
 
+# Script Categories
+* Camera 
+* Dialogue
+* Enemies
+* Interaction
+* Lantern
+* Levels
+* Menus
+* Misc
+* Moving Platforms
+* Parallax
+* Platforming
+* Player
+* Province Discovery
+* Timer
+* Water
