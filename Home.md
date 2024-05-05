@@ -14,9 +14,11 @@ Welcome to the Wiki hub for Case File: Dream
 
 [[Core Mechanics]]
 
+[[Game Design]]
+
 [[Mechanics]]
 
-[[Game Design]]
+
 
 [[In Game Assets]]
 
