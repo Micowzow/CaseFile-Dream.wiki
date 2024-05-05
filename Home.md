@@ -16,8 +16,6 @@ Welcome to the Wiki hub for Case File: Dream
 
 [[Mechanics]]
 
-[[Flow Chart]]
-
 [[Game Design]]
 
 [[In Game Assets]]
