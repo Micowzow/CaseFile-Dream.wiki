@@ -43,6 +43,7 @@
 
 ![Scene 2 Concept Continued](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/8655c398-84cc-42cb-844d-5770b2abbde0)
 (Catherine)
+
 ![Game Assets Catherine](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/c499dd17-599d-4982-b50b-fe00cfedec02)
 (Catherine)
 
