@@ -24,8 +24,6 @@ Welcome to the Wiki hub for Case File: Dream
 
 [[Level Design]]
 
-[[Mechanics]]
-
 [[Naming Conventions]]
 
 [[Unity Checklist]]
