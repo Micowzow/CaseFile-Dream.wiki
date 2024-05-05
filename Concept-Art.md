@@ -1,6 +1,10 @@
 # Character Concept Art # 
 
 ### Main Character ###
+
+* bunny mage with soft floating jumps
+* practicing magics tries to save the world from the evil minds
+
 ![MainCharacterConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/173175c8-3ae1-4ce3-b459-9706c343153c)
 (Xinran)
 
@@ -9,6 +13,9 @@
 (Catherine)
 
 ### Professor/Priest ###
+
+* deer / moose / forest elements / head of church / old / ancient / wise / pure
+
 ![PriestConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/f46a0d2f-de6a-46e3-a1c4-b27d91df48b4)
 ![PriestColorTest](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/7ed1eecd-cee6-40ca-b3a7-31421c6601c0)
 (Xinran)
@@ -18,6 +25,9 @@
 (Catherine)
 
 ### Creatures (Nightmares) ###
+
+* minions of evil god / mindless / spread across entire Dream World
+
 ![CreatureConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/b4fbc8f5-7337-43ee-ba24-118aad6165e5)
 (Xinran)
 
@@ -57,6 +67,7 @@ Environment Assets. Underground/Church
 
 Broken Platforms. Underground/Church
 * floating broken parts of the underground ruin, driven by magical sources from glowing purple floras in the Dream World
+
 ![Broken Platforms](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/8c07cd56-f6a1-4dd4-a6c9-6a5f4733849a)
 (Xinran)
 
