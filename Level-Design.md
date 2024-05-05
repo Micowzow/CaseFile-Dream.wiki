@@ -12,12 +12,10 @@
 
 **Concept:** The place that player first lands after transporting to the Dream World, the underground hallway before entering the Church (major area); Keywords: Underground, Abandoned.
 
-**Map Blockout**
-(Blockout image without art asset)
-
 **Map Design**
-(level image with art asset added)
-![image](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/8a3cb858-9cf8-4911-8597-341f2db1039c)
+![levelUndergroundpart_1](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/be8597c1-5962-4dd0-997e-b50546bb4817)
+![levelUndergroundpart_2](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/c5146685-cb99-4d70-a8d3-a866c20bba3d)
+![levelUndergroundpart_3](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/6bd5ef70-258b-4987-9c21-f57da13476b7)
 
 ## Outside Church ##
 **Aim:** Showing the environment above ground and the outside look of the Church.
