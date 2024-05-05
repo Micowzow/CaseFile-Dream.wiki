@@ -55,3 +55,9 @@ Unity Checklist
 * Foreground 1
 * Foreground 2
 
+# Tile Sets
+* Dark Brick Tile Set
+* Death Tile Set
+* Carpet Tile Set
+* Rule Set Tile Set
+
