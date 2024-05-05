@@ -76,7 +76,7 @@ Purpose: transition from underground to above ground
 # Design Drafts #
 ## Underground (Level.Intro) ##
 
-Puzzle Ideations (some from group discussions)
+Puzzle Ideations (from group discussions)
 ![puzzle ideas](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/3878b625-4a17-446b-bbb3-eb8a36e86b5a)
 
 Early Draft Blockout
