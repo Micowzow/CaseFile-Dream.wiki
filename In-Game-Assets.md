@@ -16,6 +16,7 @@ see [Importing Into Unity](https://github.com/Micowzow/CaseFile-Dream/wiki/Anima
 ### 
 
 ## Environment
+- Environment assets are kept in the ArtAssets -> Environment folder in the unity project and will be separated into level folder
 - Environment assets are separated into layers
 1.  BG3
 1.  BG2
