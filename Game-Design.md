@@ -2,6 +2,9 @@
 [ short description of how the game works]
 
 # Title Screen
+The title screen may be changed in the future. 
+The current title screen is simple with only three buttons: Play, Pause, and Exit. The canvas is dark, nearly pitch black with the large window that lets light into the room. This light silhouettes the main character which sits at the bottom of the window. The height of the window compared to the main character emphasis how small they are and the expansiveness and importance of the journey they are going to undertake. The contrast of light to dark also hints at the importance of light in the game play and narrative.
+
 Design Insights (why choosing this design?) - Semester 2
 
 (Insert Final Image of Title Screen here - Semester 2)
