@@ -15,4 +15,24 @@ see [Importing Into Unity](https://github.com/Micowzow/CaseFile-Dream/wiki/Anima
 
 ### 
 
+## Environment
+- Environment assets are separated into layers
+* BG3
+* BG2
+* BG1
+* MG
+* FG1
+* FG2
+- Layering system is used for the parallax system of the camera
+- Background layers that appear further away have a higher float parallax value and get lower values the closer they are to the player e.g BG3 = 2f, BG2 = 1f
+- Foreground elements work with negative float values and get higher as they move away from the player e.g. FG1 = -1f, FG2 = -2f
+
+## Lighting
+-Lighting system work off of the Unity 2DURP lighting system
+-2D lights are used and must have the Unity 2D lighting script attached to them in order to work
+-Level lighting is set to sorting layers for each background and foreground layer
+-Player and platforms have their own separate Global lighting layer
+-When creating a Light assign it to the targeted sorting layer that it is affecting
+
+## Particle Systems
 
