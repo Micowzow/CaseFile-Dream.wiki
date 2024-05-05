@@ -56,6 +56,7 @@ Environment Assets. Underground/Church
 (Catherine)
 
 Broken Platforms. Underground/Church
+* floating broken parts of the underground ruin, driven by magical sources from glowing purple floras in the Dream World
 ![Broken Platforms](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/8c07cd56-f6a1-4dd4-a6c9-6a5f4733849a)
 (Xinran)
 
