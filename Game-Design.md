@@ -26,10 +26,13 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 * Who enjoys puzzle solving challenges
 
 
-# Tutorial
-* about tutorial 
+# Tutorial Game Flow
+The tutorial level has minimal features compared to the full levels. The main aim of the tutorial is to introduce the player to the concept of basic puzzling, platforming and exploration. 
+* Read the tutorial text to learn how to interact with candles and light.
+* Explore the map with the aid of light to unlock new areas and move to the next section.
+* Meet the main NPC, the Professor, to learn lore.
 
-# Game Flow
+# Regular Game Flow
 * Talk to NPCs to learn the goals for the area (levels)
 * Starts explore the map to find items and clues for murder cases
 * Bring all the required items and clues back to NPCs to get their memories (memories are the major clues for the final case - Reveal the Murderer)
