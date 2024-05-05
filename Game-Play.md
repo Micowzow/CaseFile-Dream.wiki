@@ -1,4 +1,5 @@
 ## Description ##
+- environment exploration driven puzzle
 
 ## First Five Minutes ##
 After opening the game up players are met with the main menu. Most of the screen is pitch black aside from a open window which lets bright light shine in. Here the silhouette of the main character is outlined as they stand in front of the door, inviting the player to play and explore the world a head of them. The menu screen has three buttons: Play, Pause and Exit. The player can navigate the main menu with the mouse and left click to select the buttons. Pressing the Play button will lead players into the tutorial room and the beginning of the game. The Exit button will close the game. 
@@ -20,8 +21,16 @@ There is currently no music for the game.
 - Walking: WASD
 - Continue Dialogue: Left click/F
 
+## Candles and Flames ##
+- fireflies at start
+- different flames to unlock certain doors
+- three flames at once
+- gameplay: being strategic and exploring the map to find the different flames to access more
+
 ## Hazards and Enemies ##
 Death Pit: Players have the opportunity to fail their jumps and fall out of the map which kills them. Any light they have picked up remains with them.
+Enemies:
+Timer: 
 
 ## Waypoints ##
 Upon death players will respawn at the last waypoint they clicked on.
