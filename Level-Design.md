@@ -1,13 +1,13 @@
 # World Map #
 * Church Area
-  * Underground (Level Intro)
-  * Outside Church
+  * Underground (Level.Intro)
+  * Outside Church (Room.1)
   * Inside Church (to be updated Semester 2)
-  * Underground Church / Starts investigate murder cases (Semester 2)
+  * Underground Church / Starts investigating murder cases (Semester 2)
 * Other Areas to be updated Semester 2
 
 # Church Area #
-## Underground (Level Intro) ##
+## Underground (Level.Intro) ##
 **Aim:** This level act as a tutorial for players to learn the basic game mechanics and controls of the game and introduce players to the world concepts.
 
 **Concept:** The place that player first lands after transporting to the Dream World, the underground hallway before entering the Church (major area); Keywords: Underground, Abandoned.
@@ -45,7 +45,7 @@ Purpose / Player learns that:
 * enter conversation with NPC while collide with them
 * explore to find fireflies with the right color that allows them to unlock more areas
 * falling (collide) into void liquids will transport player to the last rebirth point
-* doors requires specific color flames to be unlocked
+* doors requires specific color flames to be unlocked (blue, pink, red)
 * candle will holds more than one color of flame at once
 
 **Map Design Part 3.**
@@ -53,23 +53,26 @@ Purpose / Player learns that:
 
 ![levelUndergroundpart_3](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/6bd5ef70-258b-4987-9c21-f57da13476b7)
 
-**jump puzzles leads all the way up to reach surface area (exits Underground - Enter Outside Church)**
+**Platforms leads all the way up to reach surface area (exits Underground - Enter Outside Church)**
 
-Purpose: transition from underground to surface
+Purpose: transition from underground to above ground
 
-## Outside Church ##
+## Outside Church (Room.1) ##
 **Aim:** Showing the environment above ground and the outside look of the Church.
 
 **Concept:** Currently the Church is under evil influence from the nightmares in the Dream World; Keywords: Nightmare, Church, Candles.
 
-**Map Design**
-(level image with art asset added)
+**Screenshot**
+![roomOutsideChurch](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/e77c8ca2-8811-45e0-a285-9008f4f0b189)
 
 ## Inside Church ##
 **Aim:** Showing the inside look of the Church.
 
 **Concept:** Currently the Church is under evil influence from the nightmares in the Dream World; Keywords: Nightmare, Church, Candles.
 
-**Map Design**
-(level image with art asset added)
+**Screenshot**
+(to be updated Semester 2)
+
+# Design Drafts #
+## Underground (Level.Intro) ##
 
