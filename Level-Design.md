@@ -76,3 +76,28 @@ Purpose: transition from underground to above ground
 # Design Drafts #
 ## Underground (Level.Intro) ##
 
+Puzzle Ideations (some from group discussions)
+![puzzle ideas](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/3878b625-4a17-446b-bbb3-eb8a36e86b5a)
+
+Early Draft Blockout
+![levelUnderground_EarlyDraft](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/5acfe947-eef8-46d0-b747-d3114ff9ec94)
+
+Underground + Church Map Room Layouts Planning
+![levelUnderground+Church_roomLayouts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/9eb8022d-4500-4f97-a57d-78f8f3f3b589)
+
+Map Extension Planning version 1.0
+![levelUnderground_ExtensionDraft_1](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/1050c9e5-5ce5-47d8-ac78-9a378085c0dc)
+
+Map Extension Planning version 1.1
+![levelUnderground_ExtensionDraft_2](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/ec53dfd8-1692-43a2-8a92-dc881ca56613)
+
+Level Preview with Concept
+![levelUnderground_withConceptPreview](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/9a06c9f8-6c57-49b3-9d9b-6dfe5747c101)
+
+Final Drafts
+![levelUnderground_FinalDrafts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/decb314a-38bc-406c-9275-8df732a8d05c)
+
+EDITOR's NOTES:
+* from map extension to final drafts (may looks disconnected), the map was vertically stretched in order to show the purposes of elevators (differentiates between areas that requires jumping only and elevator only) - from feedbacks in team
+* Drafts/Planning (Xinran)
+* Blockout and Editing in Unity (Xinran & Ben)
