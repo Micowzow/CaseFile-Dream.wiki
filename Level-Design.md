@@ -35,13 +35,3 @@
 **Map Design**
 (level image with art asset added)
 
-# Layering in Unity #
-**Parallax Scrolling (layers from bottom 0 to top):** 
-* Background 3
-* Background 2
-* Background 1 
-* Midground 
-* Platforms
-* Tile map (Default Same layer as Character is)
-* Foreground 1
-* Foreground 2
