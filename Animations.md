@@ -3,7 +3,7 @@ should be made in aseprite and exported into separate sprite sheets
 
 size of cells should be consistent throughout animations of the same character 
 
-see Naming Conventions for file name
+see [Naming Conventions](https://github.com/Micowzow/CaseFile-Dream/wiki/Naming-Conventions) for file name
 
 
 ![sheetMainCharaWalk64-64](https://github.com/Micowzow/CaseFile-Dream/assets/163104465/3b6d4826-c4b7-4715-8bd4-6293bd5d03ad)
