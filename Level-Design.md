@@ -98,7 +98,9 @@ Final Drafts
 ![levelUnderground_FinalDrafts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/decb314a-38bc-406c-9275-8df732a8d05c)
 
 EDITOR's NOTES:
-* from map extension to final drafts (may looks disconnected), the map was vertically stretched in order to show the purposes of elevators (differentiates between areas that requires jumping only and elevator only) - from feedbacks in team
+* From map extension to final drafts (may looks disconnected), the map was vertically stretched in order to show the purposes of elevators (differentiates between areas that requires jumping only and elevator only) - from feedback received in team
+* Overall, it is an intro to the game, map starts from small and opens up, puzzles from simple and gradually become complex, jumping platforms in platformer (as Main Character is a bunny, so jumping is one of the major game plays)
+* Camera size - sets at comfortable viewable range size for player to be aware of the surroundings (e.g. see where the next platform is, see if there is an enemy at front that needs to be avoided)
 * Ideation/Discussion/Feedback (Team)
 * Drafts/Planning (Xinran)
 * Blockout and Editing in Unity (Xinran & Ben)
