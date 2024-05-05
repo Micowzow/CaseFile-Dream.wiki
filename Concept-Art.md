@@ -25,28 +25,37 @@
 (to be added Semester 2)
 
 # Envioronment Concept Art # 
+## Underground/Church ##
 
+Early Map Ideas
 ![First Map Ideas](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/bfa29d31-151e-4253-99a5-16bc18370474)
 (Catherine)
 
+Concepts. Underground/Church
 ![Background Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/d74b21cb-be09-4f1e-98f3-d99eef96136d)
 (Catherine)
 
+Concepts. Underground/Church
 ![Church Area Map Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/b89cd47d-d7c8-4235-8af5-b2805d05ca52)
 (Xinran)
 
+Concepts. Underground/Church
 ![Environment Concept 1](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/aed82a27-3c49-4741-86bb-9371bb594550)
 (Catherine)
 
+Colour Tests
 ![First Colour Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/6b8719e6-0aa0-4481-a25d-2e944da19e1e)
 (Catherine)
 
+Concepts. Outside Church
 ![Scene 2 Concept Continued](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/8655c398-84cc-42cb-844d-5770b2abbde0)
 (Catherine)
 
+Environment Assets. Underground/Church
 ![Game Assets Catherine](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/c499dd17-599d-4982-b50b-fe00cfedec02)
 (Catherine)
 
+Broken Platforms. Underground/Church
 ![Broken Platforms](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/8c07cd56-f6a1-4dd4-a6c9-6a5f4733849a)
 (Xinran)
 
