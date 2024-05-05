@@ -44,3 +44,14 @@ Unity Checklist
 * Dialogue Manager
 * Game Manager
 * Level Manager
+
+# Environment Sorting Layers
+* Background 3
+* Background 2
+* Background 1
+* Midground
+* Platforms
+* Tile map (Default Same layer as Character is)
+* Foreground 1
+* Foreground 2
+
