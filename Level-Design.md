@@ -91,7 +91,7 @@ Map Extension Planning version 1.0
 Map Extension Planning version 1.1
 ![levelUnderground_ExtensionDraft_2](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/ec53dfd8-1692-43a2-8a92-dc881ca56613)
 
-Level Preview with Concept (Background from Cathrine / Objects by Xinran)
+Level Preview with Concept (Background from Catherine / Objects by Xinran)
 ![levelUnderground_withConceptPreview](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/9a06c9f8-6c57-49b3-9d9b-6dfe5747c101)
 
 Final Drafts
