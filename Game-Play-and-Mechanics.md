@@ -25,6 +25,8 @@ The Spacebar Key inputs control the player jump based on when and how long the k
 Coyote Jump: Coyote Jump allows the player to Jump for a short amount of time after leaving a platform. 
 Jump Time: Holding the Jump key down for a longer period of time allows the player to jump higher.
 
+Levels: Each level will have a different theme to the other to symbolise different areas and creatures in the dream Forest. The first level: The Tutorial is themed around the outskirts and underground of the Forest. It features large overgrown tree roots and cave systems that lead up towards trees in the next scene.
+
 ### Interaction ###
 The player can use the 'E' key to interact with various types of objects
 * Examine Interactions: Examinable items or Environment elements create a pop up window with an image and a description window when the player interacts with them. eg. Objects such as Signs or objects of interest.
@@ -46,8 +48,9 @@ The player can use the 'E' key to interact with various types of objects
 
 ## Hazards and Enemies ##
 Death Pit: Players have the opportunity to fail their jumps and fall out of the map which kills them. Any light they have picked up remains with them. The aim is to utalise death to help exploration. Players are supposed to die and fail their jumps. The map is dark making platforming difficult. By dying, players realise what works and what does not after repeated deaths.
-Enemies: We have one current enemy: a conglomeration of shadow and evil. Upon touching him players will instantly die. Currently there is not any fighting mechanics. Gameplay is focused on platforming. 
-Countdown Timer: 
+Enemies: We have one current moving enemy located on solid assets. For instance, the ground and platforms. Upon touching him players will instantly die. 
+Combat: Currently there is not any fighting mechanics. Gameplay is focused on platforming. 
+Countdown Timer: When the timer runs out players will respawn at the beginning of the game, effectively dying.
 
 ## Waypoints ##
 Upon death players will respawn at the last waypoint they clicked on. These waypoints include Spawn and each Beacon.
