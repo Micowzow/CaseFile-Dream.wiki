@@ -99,5 +99,6 @@ Final Drafts
 
 EDITOR's NOTES:
 * from map extension to final drafts (may looks disconnected), the map was vertically stretched in order to show the purposes of elevators (differentiates between areas that requires jumping only and elevator only) - from feedbacks in team
+* Ideation/Discussion/Feedback (Team)
 * Drafts/Planning (Xinran)
 * Blockout and Editing in Unity (Xinran & Ben)
