@@ -1,6 +1,5 @@
 # Game Concept
-
-[ short description of how the game works]
+CaseFile Dream is a platformer based on exploration and puzzles. Through discovering new areas players are able to learn the memories of The Forest's murder victims to eventually solve the killer and stop their plight.
 
 # Title Screen
 The title screen may be changed in the future. 
@@ -13,7 +12,6 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 * Discover new memories to unlock new worlds and levels.
 * Explore distance villages and various biomes to discover the full murder mystery.
 
-
 # Genre
 * 2D Adventure Platformer
 * Detective / Mystery
@@ -24,7 +22,6 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 * Who enjoys narrative and story
 * Who enjoys suspense and mystery
 * Who enjoys puzzle solving challenges
-
 
 # Tutorial Game Flow
 The tutorial level has minimal features compared to the full levels. The main aim of the tutorial is to introduce the player to the concept of basic puzzling, platforming and exploration. 
@@ -50,8 +47,8 @@ The tutorial level has minimal features compared to the full levels. The main ai
 ## First Semester
 * Finish the Intro/Tutorial level of the game that showcases:
   * Some major game mechanics:
-    * (a list here)
-  * Character controls
+    * Timer system: you only get a certain amount of time in each level to do the puzzles. If you fail the level restarts. 
+  * Character controls: WASD for movement, space for jumping, E to pick up a candle, Q to pick up and use light, and click to navigate UI.
   * Environment - Parallax Scrolling Effects
   * Environment - Lighting & Particle Effects
   * World concepts: Characters / Environments
@@ -59,7 +56,7 @@ The tutorial level has minimal features compared to the full levels. The main ai
 * Functional Menus and UIs
 
 ## Second Semester
-* New Areas with actual murder case solving
+* New Areas (interior church, the forest exterior, the under-grove, the lake, the mine) with actual murder case solving.
 * Finalize Arts in Game
 * Finalize Levels in Game
 * Finalize Story in Game
