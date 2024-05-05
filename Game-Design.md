@@ -7,6 +7,15 @@ Design Insights (why choosing this design?) - Semester 2
 (Insert Final Image of Title Screen here - Semester 2)
 
 # Feature Set
+* 
+    Command and customize your own pirate ship
+    Seize other ships and grow your pirate armada
+    Explore the distant seas and stake claims over your territory
+    Raid, plunder and attack seaport towns and islands
+    Wield dozens of weapons including daggers, swords, and scimitars
+    Sell your loot to grow your pirate empire
+    Recruit others to join your crew
+
 
 # Genre
 * 2D Adventure Platformer
