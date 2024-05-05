@@ -23,8 +23,6 @@ Design Insights (why choosing this design?) - Semester 2
 * Bring all the required items and clues back to NPCs to get their memories (memories are the major clues for the final case - Reveal the Murderer)
 * Punish the Murderer, Game ends
 
-(Details in Flow Chart section)
-
 # Player Experience
 ## Look and Feel
 * 2D mixed art styles (pixel art & hand-painted)
