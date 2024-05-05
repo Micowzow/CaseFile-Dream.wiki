@@ -38,6 +38,8 @@ The player can use the 'E' key to interact with various types of objects
 * Examine Interactions: Examinable items or Environment elements create a pop up window with an image and a description window when the player interacts with them. eg. Objects such as Signs or objects of interest.
 * Pick Up Interactions:
 * Grab Interactions: Grab Interactions are items that can be held by the player in their hand to help complete puzzles or interact with other world elements. eg. Lanterns to light up dark areas
+* Elevators
+* Doors
 
 ### NPC Interaction ###
 * When the player walks into the trigger for an NPC they will begin to speak to the player with pop up dialogue boxes.
@@ -45,15 +47,15 @@ The player can use the 'E' key to interact with various types of objects
 * NPCs will give the player information about an area or help with certain puzzle elements
 
 ## Candles and Flames ##
-* fireflies at start
+* fireflies at start (cannot unlock doors but can unlock elevators)
 * different flames to unlock certain doors
 * three flames at once
-* gameplay: being strategic and exploring the map to find the different flames to access more
+* game-play: being strategic and exploring the map to find the different flames to access more
 
 ## Hazards and Enemies ##
-Death Pit: Players have the opportunity to fail their jumps and fall out of the map which kills them. Any light they have picked up remains with them.
-Enemies:
+Death Pit: Players have the opportunity to fail their jumps and fall out of the map which kills them. Any light they have picked up remains with them. The aim is to utalise death to help exploration. Players are supposed to die and fail their jumps. The map is dark making platforming difficult. By dying, players realise what works and what does not after repeated deaths.
+Enemies: We have one current enemy: a conglomeration of shadow and evil. Upon touching him players will instantly die. Currently there is not any fighting mechanics. Gameplay is focused on platforming. 
 Countdown Timer: 
 
 ## Waypoints ##
-Upon death players will respawn at the last waypoint they clicked on.
+Upon death players will respawn at the last waypoint they clicked on. 
