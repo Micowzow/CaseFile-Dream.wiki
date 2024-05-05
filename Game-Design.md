@@ -23,6 +23,24 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 * Who enjoys suspense and mystery
 * Who enjoys puzzle solving challenges
 
+# Target Audience Personas
+Gerald
+* Age: 17
+* Occupation: Student
+* About: Likes cute styles, watches murder documentaries
+* Gameplay style: Enjoys the story of games and cute characters
+
+Olivia
+* Age: 24
+* Occupation: Office Worker
+* About: Nerd, speed running games, DnD fanatic, Videography enthusiast
+* Gameplay style: The 100% collection player, must find and solve every puzzle
+
+# Design Pillars
+1. A platformer but not action or combat based.
+2. Exploration but directed by puzzles.
+3. A narrative driven story game but not a walking simulator.
+
 # Tutorial Game Flow
 The tutorial level has minimal features compared to the full levels. The main aim of the tutorial is to introduce the player to the concept of basic puzzling, platforming and exploration. 
 * Read the tutorial text to learn how to interact with candles and light.
