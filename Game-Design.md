@@ -1,4 +1,5 @@
 # Game Concept
+[ short description of how the game works]
 
 # Title Screen
 Design Insights (why choosing this design?) - Semester 2
