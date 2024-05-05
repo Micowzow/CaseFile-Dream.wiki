@@ -5,6 +5,7 @@
 Design Insights (why choosing this design?) - Semester 2
 
 (Insert Final Image of Title Screen here - Semester 2)
+
 # Feature Set
 
 # Genre
@@ -17,6 +18,10 @@ Design Insights (why choosing this design?) - Semester 2
 * Who enjoys narrative and story
 * Who enjoys suspense and mystery
 * Who enjoys puzzle solving challenges
+
+
+# Tutorial
+* about tutorial 
 
 # Game Flow
 * Talk to NPCs to learn the goals for the area (levels)
