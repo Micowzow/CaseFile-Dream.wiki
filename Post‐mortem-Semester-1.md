@@ -6,6 +6,8 @@
 * Communication with roadblocks and when tasks need to be done was done well with team members
 * Understanding time frame for the project and the overall scope of our game
 * Flexibility with skills and time was managed well 
+* The mix between pixel art and traditional was received well
+* Art assets came out well
 
 ### What didn't go well
 * We wish unity was nice
