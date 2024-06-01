@@ -2,4 +2,4 @@
 
 ### What didn't go well
 
-### What would yo do differently
+### What you would have done differently
