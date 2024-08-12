@@ -1,9 +1,9 @@
 # World Map #
 * Church Area
   * Underground (Level.Intro)
-  * Outside Church (Room.1)
-  * Inside Church (to be updated Semester 2)
-  * Underground Church / Starts investigating murder cases (Semester 2)
+  * Outside Cathedral (Room.1)
+  * Cathedral (Hub Room)
+  * Forest (Level.1)
 * Other Areas to be updated Semester 2
 
 # Church Area #
