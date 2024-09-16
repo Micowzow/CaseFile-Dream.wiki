@@ -73,7 +73,7 @@ Purpose: transition from underground to above ground
 **Screenshot**
 (to be updated Semester 2)
 
-## The Forest (Level.01) ##
+## The Forest (Level.1) ##
 **Aim:** This level has one of the major goal for players to achieve (Bring back the Power of "Life") introducing new game mechanics on top of the existing ones from the tutorial level, viewing new biomes and story continues.
 
 **Concept:** In centre of the magic forest the ancient tree holds the Power of "Life", but it is currently sick from the nightmares' pollutions and has become weakened and not able to access it's power; Keywords: Lively, Forestry, Myth.
