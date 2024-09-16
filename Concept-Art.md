@@ -24,11 +24,16 @@
 ![VictimConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/f29a18d7-d1d2-4390-9363-453b9c021499)
 (Catherine)
 
+(The victim setting is in the early development stage, but design brief switched so it is no longer applicable as victims, but general Dream World denizens/fairies)
+
 ### Creatures (Nightmares) ###
 
 * minions of evil god / mindless / spread across entire Dream World
 
 ![CreatureConcept](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/b4fbc8f5-7337-43ee-ba24-118aad6165e5)
+(Xinran)
+
+![IMG_0869](https://github.com/user-attachments/assets/cfd755ee-4ed4-406d-aa0a-7221c71ac984)
 (Xinran)
 
 ### Evil God ###
