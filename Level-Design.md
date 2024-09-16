@@ -65,10 +65,18 @@ Purpose: transition from underground to above ground
 **Screenshot**
 ![roomOutsideChurch](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/e77c8ca2-8811-45e0-a285-9008f4f0b189)
 
-## Inside Church ##
+## Cathedral (Room.2) ##
 **Aim:** Showing the inside look of the Church.
 
-**Concept:** Currently the Church is under evil influence from the nightmares in the Dream World; Keywords: Nightmare, Church, Candles.
+**Concept:** Currently the Cathedral is the only shelter away from the nightmares in the Dream World; Keywords: Lively, Forestry, Spiritual.
+
+**Screenshot**
+(to be updated Semester 2)
+
+## The Forest (Level.01) ##
+**Aim:** This level has one of the major goal for players to achieve (Bring back the Power of "Life") introducing new game mechanics on top of the existing ones from the tutorial level, viewing new biomes and story continues.
+
+**Concept:** In centre of the magic forest the ancient tree holds the Power of "Life", but it is currently sick from the nightmares' pollutions and has become weakened and not able to access it's power; Keywords: Lively, Forestry, Myth.
 
 **Screenshot**
 (to be updated Semester 2)
