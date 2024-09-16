@@ -105,6 +105,13 @@ Level Preview with Concept (Concept Art from Catherine)
 Final Drafts
 ![levelUnderground_FinalDrafts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/decb314a-38bc-406c-9275-8df732a8d05c)
 
+## The Forest (Level.1) ##
+Map Layout Draft
+
+Map Block Out
+
+Puzzle Layout Planning
+
 EDITOR's NOTES:
 * From map extension to final drafts (may looks disconnected), the map was vertically stretched in order to show the purposes of elevators (differentiates between areas that requires jumping only and elevator only) - from feedback received in team
 * Overall, it is an intro to the game, map starts from small and opens up, puzzles from simple and gradually become complex, jumping platforms in platformer (as Main Character is a bunny, so jumping is one of the major game plays)
