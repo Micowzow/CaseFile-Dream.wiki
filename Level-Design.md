@@ -110,10 +110,7 @@ Map Layout Draft
 ![image](https://github.com/user-attachments/assets/4cbb9f41-8a92-4aeb-8d54-4416ac2f1e51)
 (Ben)
 
-Map Block Out
-
-
-Puzzle Layout Planning
+Map Block Out in Tiled (Ben) & Puzzle Layout Planning
 ![Capture](https://github.com/user-attachments/assets/bf49e8da-baf2-4936-80f8-92fd083db3ff)
 (The World's Grove)
 
