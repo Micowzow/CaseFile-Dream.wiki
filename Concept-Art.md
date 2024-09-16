@@ -72,8 +72,16 @@ Broken Platforms. Underground/Church
 (Xinran)
 
 ## Cathedral ##
+Concepts. Cathedral
+
+Colour Tests
+![Cathedral Colour Test](https://github.com/user-attachments/assets/8e5a717b-4ee0-4df1-ad44-0e9160804565)
+(Xinran)
 
 ## The Forest ##
+Concepts. Treetop Walk / The World's Grove / The Cove
+![Environment Concepts](https://github.com/user-attachments/assets/9bd59e9a-5e0b-4349-b7b0-cd7618acb499)
+(Xinran)
 
 ### Main Menu ###
 ![Main Menu Concepts](https://github.com/Micowzow/CaseFile-Dream/assets/62030280/638b9da3-a6fa-4e11-b0c0-54db0374cb4a)
