@@ -107,10 +107,27 @@ Final Drafts
 
 ## The Forest (Level.1) ##
 Map Layout Draft
+![image](https://github.com/user-attachments/assets/4cbb9f41-8a92-4aeb-8d54-4416ac2f1e51)
+(Ben)
 
 Map Block Out
 
+
 Puzzle Layout Planning
+![Capture](https://github.com/user-attachments/assets/bf49e8da-baf2-4936-80f8-92fd083db3ff)
+(The World's Grove)
+
+![Capture1](https://github.com/user-attachments/assets/33aa8681-288f-4de0-9d30-223afbe7d39b)
+(Treetop Walk)
+
+![Capture2](https://github.com/user-attachments/assets/d5a24b70-5ef5-4fcc-8f17-ceedd9c3a1e7)
+(The Grotto)
+
+![Capture3](https://github.com/user-attachments/assets/7ab9561c-5847-4a2d-8e08-a9ad148c0a29)
+(The Garden)
+
+![Capture4](https://github.com/user-attachments/assets/733d0100-5232-4a5a-9aa2-b10e4f93f6a0)
+(The Cove)
 
 EDITOR's NOTES:
 * From map extension to final drafts (may looks disconnected), the map was vertically stretched in order to show the purposes of elevators (differentiates between areas that requires jumping only and elevator only) - from feedback received in team
