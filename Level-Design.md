@@ -4,7 +4,6 @@
   * Outside Cathedral (Room.1)
   * Cathedral (Hub Room)
   * Forest (Level.1)
-* Other Areas to be updated Semester 2
 
 # Church Area #
 ## Underground (Level.Intro) ##
