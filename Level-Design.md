@@ -108,6 +108,10 @@ Final Drafts
 ![levelUnderground_FinalDrafts](https://github.com/Micowzow/CaseFile-Dream/assets/163103363/decb314a-38bc-406c-9275-8df732a8d05c)
 
 ## The Forest (Level.1) ##
+Map Layout Sample
+![map draft](https://github.com/user-attachments/assets/bfa76933-8749-4fb7-a665-a5af55e971a6)
+(Xinran)
+
 Map Layout Draft
 ![image](https://github.com/user-attachments/assets/4cbb9f41-8a92-4aeb-8d54-4416ac2f1e51)
 (Ben)
