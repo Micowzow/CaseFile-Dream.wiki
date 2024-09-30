@@ -77,7 +77,18 @@ Broken Platforms. Underground/Church
 (Xinran)
 
 ## Cathedral ##
-Concepts. Cathedral
+Concepts. Cathedral World Tree Window Ver.
+![IMG_0245](https://github.com/user-attachments/assets/27d13441-cb45-468c-b8c7-fce3e4f24e63)
+(Xinran)
+
+Concepts. Cathedral World Tree Flower Ver.
+![IMG_0238](https://github.com/user-attachments/assets/6dddadf0-860f-47a6-b3ec-bc399d1c48cc)
+(Xinran)
+
+Sample Cutscene Storyboard & Notes. 
+![IMG_0255](https://github.com/user-attachments/assets/18ddc78a-b74f-4e1c-b665-23d570d4dede)
+![IMG_0239](https://github.com/user-attachments/assets/8920d611-a0ec-454d-8dbc-e2c02aa3707c)
+(Xinran)
 
 Colour Tests
 ![Cathedral Colour Test](https://github.com/user-attachments/assets/8e5a717b-4ee0-4df1-ad44-0e9160804565)
