@@ -1,5 +1,5 @@
 # Game Concept
-CaseFile Dream is a platformer based on exploration and puzzles. Through discovering new areas players are able to learn the memories of The Forest's murder victims to eventually solve the killer and stop their plight.
+The Everdream is a narrative platformer based on exploration and puzzle solving that sets in a story of collapsing Dream World under evil influences. Through exploring new areas, players can collect the items that can help save the World from collapsing and discover the dark secret truth behind.
 
 # Title Screen
 The title screen may be changed in the future. 
@@ -8,13 +8,13 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 (Insert Final Image of Title Screen here - Semester 2)
 
 # Feature Set
-* Gather and use various forms of light to solve puzzles.
-* Discover new memories to unlock new worlds and levels.
-* Explore distance villages and various biomes to discover the full murder mystery.
+* Gather and use various forms of light to solve puzzles in your Dream World journey.
+* Discover and unlock new worlds and levels through suspenseful stories.
+* Explore dream realms with various biomes rendered with beautiful art.
 
 # Genre
-* 2D Adventure Platformer
-* Detective / Mystery
+* Adventure / Platformer
+* Tags: 2D / Dream / Mystery / Narrative / Colorful / Cute
 * Fantasy Story, Exploration and Puzzle
 
 # Target Audience
@@ -27,7 +27,7 @@ The current title screen is simple with only three buttons: Play, Pause, and Exi
 Gerald
 * Age: 17
 * Occupation: Student
-* About: Likes cute styles, watches murder documentaries
+* About: Likes cute styles, watches crime documentaries
 * Gameplay style: Enjoys the story of games and cute characters
 
 Olivia
@@ -49,9 +49,9 @@ The tutorial level has minimal features compared to the full levels. The main ai
 
 # Regular Game Flow
 * Talk to NPCs to learn the goals for the area (levels)
-* Starts explore the map to find items and clues for murder cases
-* Bring all the required items and clues back to NPCs to get their memories (memories are the major clues for the final case - Reveal the Murderer)
-* Punish the Murderer, Game ends
+* Starts exploring the map to find items and clues for their requests
+* Complete all NPC's quests to get the important item (ancient magics that helps to save the Dream World from Nightmares - evil influences)
+* Punish the Evil God Believer, Game ends
 
 # Player Experience
 ## Look and Feel
