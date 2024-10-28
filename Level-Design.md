@@ -83,6 +83,8 @@ Purpose: transition from underground to above ground
 **World's Grove.**
 ***
 
+![屏幕截图 2024-10-28 131719](https://github.com/user-attachments/assets/06f05f8d-0e01-4449-af0a-8c1ee45cfda9)
+
 **Connects other 4 parts of the forest, where the Giant Tree (Lord of the Forest) is located**
 
 Purpose / Player learns to: 
@@ -95,6 +97,8 @@ Purpose / Player learns to:
 **Grotto.**
 ***
 
+![屏幕截图 2024-10-28 134419](https://github.com/user-attachments/assets/22f8d875-ed27-43db-b6ed-abcde985fbef)
+
 **The stars and glowing lilies were the light source in this dark grotto, you can hear water running underground...**
 
 Purpose / Player learns to: 
@@ -106,6 +110,8 @@ Purpose / Player learns to:
 **Treetop.**
 ***
 
+![屏幕截图 2024-10-28 134358](https://github.com/user-attachments/assets/6a9f9a97-3748-49df-af5a-6408443d931d)
+
 **Trees here grow to the sky, the forest seems to be in the harvest season, but you can hear someone sobbing from above...**
 
 Purpose / Player learns to: 
@@ -116,6 +122,8 @@ Purpose / Player learns to:
 **Cove.**
 ***
 
+![屏幕截图 2024-10-28 134435](https://github.com/user-attachments/assets/9b56edf1-e0be-42d4-8529-1b3203e2777f)
+
 **This place is dark and you can hear eerie echoes...you find yourself surrounded by deep ocean creatures**
 
 Purpose / Player learns to: 
@@ -125,6 +133,8 @@ Purpose / Player learns to:
 
 **Garden.**
 ***
+
+![屏幕截图 2024-10-28 134449](https://github.com/user-attachments/assets/bcfdcfc4-bd62-4ed8-bbcf-b26b4f82f0fe)
 
 **Flowers floating around this place, seems like a sweet dream but yet you cannot ignore the odd smell coming from somewhere...**
 
