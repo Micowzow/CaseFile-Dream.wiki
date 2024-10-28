@@ -1,11 +1,11 @@
 # Game Concept
-The Everdream is a narrative platformer based on exploration and puzzle solving that sets in a story of collapsing Dream World under evil influences. Through exploring new areas, players can collect the items that can help save the World from collapsing and discover the dark secret truth behind.
+The Everdream is a narrative platformer based on exploration and puzzle solving that sets in a story of a collapsing Dream World under evil influences. Through exploring new areas, players can collect the items that can help save the World from collapsing and discover the dark secret truth behind it.
 
 # Title Screen
-The title screen may be changed in the future. 
-The current title screen is simple with only three buttons: Play, Pause, and Exit. The canvas is dark, nearly pitch black with the large window that lets light into the room. This light silhouettes the main character which sits at the bottom of the window. The height of the window compared to the main character emphasis how small they are and the expansiveness and importance of the journey they are going to undertake. The contrast of light to dark also hints at the importance of light in the game play and narrative.
+The title screen has the Game Title designed by Gran on the right and the UI (Play, Skip, Quit) and team logo (bottom left) designed by Cat, On the left it is a combination of the art assets of the environment in-game, which showcases the general vibe of the game and the iconic eye icon designed by Cat is above, metaphor of "you're constantly being watched by ???". 
 
-(Insert Final Image of Title Screen here - Semester 2)
+![屏幕截图 2024-10-28 125306](https://github.com/user-attachments/assets/31ad4996-d3ea-4c52-aeeb-22ca53afeaeb)
+(Title Screen of The Everdream)
 
 # Feature Set
 * Gather and use various forms of light to solve puzzles in your Dream World journey.
