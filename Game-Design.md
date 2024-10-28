@@ -56,9 +56,9 @@ The tutorial level has minimal features compared to the full levels. The main ai
 # Player Experience
 ## Look and Feel
 * 2D mixed art styles (pixel art & hand-painted)
-* Dream like world / Dark Fantasy / Religious Fantasy / Surreal Animals
+* Dream-like world / Dark Fantasy / Religious Fantasy / Surreal Animals and Creatures
 * Being chased by time, nightmares, destiny
-* Environment changes as the game progresses, in contrast: at start - Dark Nightmare World vs. in the end - Bright Lively World
+* Environment changes as the game progresses, in contrast: at start - Dark Nightmare World vs. in the end - Bright Lively World, also with time passing by - collapsing World of pink nightmare fogs growing
 
 # Project Scope
 
