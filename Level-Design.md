@@ -80,8 +80,59 @@ Purpose: transition from underground to above ground
 
 **Concept:** In centre of the magic forest the ancient tree holds the Power of "Life", but it is currently sick from the nightmares' pollutions and has become weakened and not able to access it's power; Keywords: Lively, Forestry, Myth.
 
-**Screenshot**
-(to be updated Semester 2)
+**World's Grove.**
+***
+
+**Connects other 4 parts of the forest, where the Giant Tree (Lord of the Forest) is located**
+
+Purpose / Player learns to: 
+
+* The major objective in this forest (Collect The Heart of the Forest - Ancient power of Life)
+* Encounters new NPC Giant Tree
+* Accept main quest - to help denizens in the forest
+* Encounters new enemy beetle
+
+**Grotto.**
+***
+
+**The stars and glowing lilies were the light source in this dark grotto, you can hear water running underground...**
+
+Purpose / Player learns to: 
+
+* Encounters new NPC Racoon
+* Accept NPC quest (Racoon) - Buy everything in Racoon's shop
+* Collect essence dropped from nightmare enemies and exchange with Racoon for items that allow access to deeper areas of the forest
+
+**Treetop.**
+***
+
+**Trees here grow to the sky, the forest seems to be in the harvest season, but you can hear someone sobbing from above...**
+
+Purpose / Player learns to: 
+
+* Encounters new NPC Bird
+* Accept NPC quest (Bird) - Find all 4 nuts that are lost everywhere in this forest (some might be stolen)
+
+**Cove.**
+***
+
+**This place is dark and you can hear eerie echoes...you find yourself surrounded by deep ocean creatures**
+
+Purpose / Player learns to: 
+
+* Encounters new NPC Polar bear
+* Accept NPC quest (Polar bear) - Save him from the nightmare ice that trapped him there forever
+
+**Garden.**
+***
+
+**Flowers floating around this place, seems like a sweet dream but yet you cannot ignore the odd smell coming from somewhere...**
+
+Purpose / Player learns to: 
+
+* Encounters new NPC Skunk
+* Accept NPC quest (Skunk) - Bring back the secret perfume recipe to get the Skunk's attention
+* New colour of fire - Yellow (same mechanic as other fire, blocking items for the skunk quest and polar bear quest
 
 # Design Drafts #
 ## Underground (Level.Intro) ##
