@@ -71,7 +71,7 @@ Purpose: transition from underground to above ground
 **Concept:** Currently the Cathedral is the only shelter away from the nightmares in the Dream World; Keywords: Lively, Forestry, Spiritual.
 
 **Screenshot**
-(to be updated Semester 2)
+![屏幕截图 2024-10-28 131148](https://github.com/user-attachments/assets/9277cc52-4f64-4521-ad8f-f05865ac349d)
 
 # Other Area #
 
