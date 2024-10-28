@@ -68,7 +68,7 @@ Purpose: transition from underground to above ground
 ## Cathedral (Room.2) ##
 **Aim:** Showing the inside look of the Church.
 
-**Concept:** Currently the Cathedral is the only shelter away from the nightmares in the Dream World; Keywords: Lively, Forestry, Spiritual.
+**Concept:** Currently the Cathedral is the only shelter away from the nightmares in the Dream World, it also connects all realms in the Dream World through magic portals; Keywords: Lively, Forestry, Spiritual.
 
 **Screenshot**
 ![屏幕截图 2024-10-28 131148](https://github.com/user-attachments/assets/9277cc52-4f64-4521-ad8f-f05865ac349d)
